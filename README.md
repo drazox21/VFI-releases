@@ -3,7 +3,7 @@
 <h1 align="center">VFI</h1>
 <p align="center">AI frame interpolation for Mac and After Effects</p>
 
-<p align="center"><a href="../../releases/latest"><b>⬇ Download the latest beta</b></a></p>
+<p align="center"><a href="../../releases"><b>⬇ Download the latest beta</b></a></p>
 
 ---
 
@@ -22,7 +22,7 @@ on your Mac's GPU. Nothing is uploaded anywhere.
 
 ## Install
 
-1. Download **VFI-…dmg** from [Releases](../../releases/latest) and drag **VFI.app** to **Applications**.
+1. Download **VFI-…dmg** from [Releases](../../releases) and drag **VFI.app** to **Applications**.
 2. VFI isn't notarized by Apple yet, so macOS blocks it the first time. Run this once in Terminal:
    ```sh
    xattr -dr com.apple.quarantine /Applications/VFI.app
